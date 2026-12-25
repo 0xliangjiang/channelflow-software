@@ -1,4 +1,6 @@
-# ChannelFlow 客户端
+# 良匠消息转发（LJForward / ChannelFlow）免 Docker 桌面客户端
+
+> 官网与控制台：[https://ljforward.com/zh](https://ljforward.com/zh) · [新手 3 分钟教程](https://ljforward.com/zh/blog/first-forwarding) · [自有节点与桌面端说明](https://ljforward.com/zh/blog/private-node-guide)
 
 免 Docker 的本机监听、转发与 HipoBuy 客户端。用户电脑无需安装 Docker、WSL、Python、Git 或 FFmpeg；HipoBuy 的引擎和浏览器仅在需要时下载。
 
@@ -19,7 +21,7 @@ Windows：解压整个文件夹，保留 `_internal`，双击 **ChannelFlow.exe*
 macOS：解压后进入 ChannelFlow 文件夹，在终端运行：
 
 ```sh
-./channelflow connect --control-url https://channelflow.cc --node-id 网页上的节点ID
+./channelflow connect --control-url https://ljforward.com --node-id 网页上的节点ID
 ./channelflow start
 ./channelflow status
 ```
